@@ -49,6 +49,8 @@ Run any benchmark script from `examples/` (see `examples/README.md`):
 uv run examples/devices/ex_ring_resonators_aprr_srr_nrr.py
 ```
 
+Or launch the interactive [Google Colab notebooks](https://github.com/lbolla/EMpy/tree/master/examples/notebooks) directly in your browser.
+
 ## Commercial Support, Consulting & Sponsorship
 
 `EMpy` is free and open-source under the MIT License. If your team uses `EMpy` in R&D or production, commercial services are available from the author (`code@lbolla.info`):

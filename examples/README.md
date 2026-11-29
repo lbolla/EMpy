@@ -16,6 +16,20 @@ MPLBACKEND=Agg uv run examples/rcwa/ex_moharam_binary_grating.py
 
 ---
 
+## Interactive Colab Notebooks (`notebooks/`)
+
+| Domain | Notebook | Launch |
+| :--- | :--- | :--- |
+| **Devices & Ring Resonators** | [`ring_resonators_and_filters.ipynb`](notebooks/ring_resonators_and_filters.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/ring_resonators_and_filters.ipynb) |
+| **Transfer Matrix** | [`transfer_matrix_multilayers.ipynb`](notebooks/transfer_matrix_multilayers.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/transfer_matrix_multilayers.ipynb) |
+| **RCWA** | [`rcwa_gratings.ipynb`](notebooks/rcwa_gratings.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/rcwa_gratings.ipynb) |
+| **Mode Solvers** | [`waveguide_mode_solvers.ipynb`](notebooks/waveguide_mode_solvers.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/waveguide_mode_solvers.ipynb) |
+| **Waveguide Circuits** | [`waveguide_s_matrix_circuits.ipynb`](notebooks/waveguide_s_matrix_circuits.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/waveguide_s_matrix_circuits.ipynb) |
+| **Liquid Crystals** | [`liquid_crystal_optics.ipynb`](notebooks/liquid_crystal_optics.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/liquid_crystal_optics.ipynb) |
+| **Vector Scattering** | [`vector_diffraction_scattering.ipynb`](notebooks/vector_diffraction_scattering.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/vector_diffraction_scattering.ipynb) |
+
+---
+
 ## Directory Overview (22 Scripts Across 7 Domains)
 
 ### 1. `transfer_matrix/` — Isotropic & 4 × 4 Yeh–Berreman Multilayers
