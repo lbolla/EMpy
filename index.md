@@ -12,9 +12,9 @@ description: EMpy (ElectroMagnetic Python) — open-source Python suite for tran
 *(Not to be confused with the Python templating system [empy](http://www.alcyone.com/software/empy/).)*
 
 <div class="callout-box" markdown="1">
-### What's New in EMpy 3.0.0
+### What's New in EMpy 3.0
 
-`EMpy 3.0.0` is a landmark numerical, electrodynamic, and architectural release across every module of the library:
+`EMpy 3.0` is a landmark numerical, electrodynamic, and architectural release across every module of the library:
 
 - **Unified Passive Electrodynamic Conventions:** Consistent $$\exp(+i\omega t - i\mathbf{k}\cdot\mathbf{r})$$ harmonic convention, passive complex refractive index $$n = n_r - i\kappa$$ ($$\kappa \ge 0$$), passive branch selection ($$\operatorname{Re}(k_z) - \operatorname{Im}(k_z) \ge 0$$) across propagating, total-internal-reflection (TIR), and plasmonic media, and complex-symmetric linear algebra throughout.
 - **Overhauled Multilayer, Grating & Mode-Matching Solvers:** Rewritten 4 × 4 Yeh–Berreman `AnisotropicTransferMatrix` (SVD nullspace eigenmodes, biaxial binormals, cross-mode Poynting flux), ETM-stabilized `AnisotropicRCWA` with Li's inverse-rule factorization, scale-invariant `FMM1d`/`FMM2d` (SI meters & microns), and overflow-free Redheffer star-product waveguide cascades (`GenericDevice`, passive & reciprocal `SimpleJoint`).
