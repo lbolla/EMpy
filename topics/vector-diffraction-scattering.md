@@ -7,6 +7,8 @@ permalink: /vector-diffraction-scattering/
 
 ## 3D Vector Diffraction & Huygens–Kottler Scattering in Python
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/vector_diffraction_scattering.ipynb)
+
 `EMpy.scattering` evaluates **3D vector Huygens–Kottler–Stratton–Chu diffraction integrals** (`currentsScatteringKottler`) for arbitrary equivalent electric and magnetic surface currents $$(\mathbf{J}, \mathbf{M})$$ radiating into lossless or passive lossy homogeneous dielectric media.
 
 ---

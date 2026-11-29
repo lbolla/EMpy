@@ -7,6 +7,8 @@ permalink: /waveguide-mode-solvers/
 
 ## Optical Waveguide Mode Solvers (FD, PML & FMM) in Python
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/waveguide_mode_solvers.ipynb)
+
 `EMpy.modesolvers` provides both **finite-difference (`FD`)** and semi-analytical **Film Mode Matching (`FMM`)** eigenmode solvers for 1D slab and 2D channel/rib optical waveguides.
 
 ---

@@ -7,6 +7,8 @@ permalink: /rcwa-gratings/
 
 ## Rigorous Coupled-Wave Analysis (RCWA) in Python
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/rcwa_gratings.ipynb)
+
 `EMpy.RCWA` implements **Rigorous Coupled-Wave Analysis** (also known as the Fourier Modal Method) for periodic multilayer gratings in planar, conical, and 3D anisotropic regimes.
 
 ---

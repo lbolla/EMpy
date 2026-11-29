@@ -7,6 +7,8 @@ permalink: /liquid-crystal-optics/
 
 ## Liquid-Crystal Electro-Optics & Oseen–Frank BVP in Python
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/liquid_crystal_optics.ipynb)
+
 `EMpy.utils.LiquidCrystalCell` solves the coupled 1D **Oseen–Frank elastic free-energy** ($$K_{11}, K_{22}, K_{33}$$, chiral wavenumber $$q_0$$) and **inhomogeneous Laplace electrostatic** boundary-value problem natively via `scipy.integrate.solve_bvp`, and expands the resulting director profile into a 4 × 4 Berreman `Multilayer` stack for `AnisotropicTransferMatrix`.
 
 ---

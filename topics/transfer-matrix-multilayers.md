@@ -7,6 +7,8 @@ permalink: /transfer-matrix-multilayers/
 
 ## Transfer Matrix Method (2 × 2 & 4 × 4 Yeh–Berreman) in Python
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/transfer_matrix_multilayers.ipynb)
+
 `EMpy.transfer_matrix` provides exact frequency-domain **transfer matrix method (TMM)** solvers for planar stratified media across isotropic, dispersive, lossy, plasmonic, and arbitrarily 3D-rotated anisotropic multilayers.
 
 ---

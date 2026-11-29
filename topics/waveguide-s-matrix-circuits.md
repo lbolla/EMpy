@@ -7,6 +7,8 @@ permalink: /waveguide-s-matrix-circuits/
 
 ## Waveguide S-Matrix Circuits & Mode-Matching in Python
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/waveguide_s_matrix_circuits.ipynb)
+
 `EMpy.modesolvers.geometries` and `EMpy.modesolvers.interface` compute generalized **$$2N \times 2N$$ mode-matching scattering matrices (S-matrices)** at waveguide discontinuities and cascade multi-section photonic circuits without exponential overflow.
 
 ---
