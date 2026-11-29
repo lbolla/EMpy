@@ -4,6 +4,22 @@ All notable changes to `EMpy - ElectroMagnetic Python` are documented in this fi
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.2] - 2026-11-29
+
+### Added
+
+- **Documentation & Interactive Notebooks:**
+  - Added 7 interactive Google Colab notebooks in `examples/notebooks/` covering every domain (`ring_resonators_and_filters.ipynb`, `transfer_matrix_multilayers.ipynb`, `rcwa_gratings.ipynb`, `waveguide_mode_solvers.ipynb`, `waveguide_s_matrix_circuits.ipynb`, `liquid_crystal_optics.ipynb`, and `vector_diffraction_scattering.ipynb`) and linked them from `examples/README.md` and `README.md`.
+  - Expanded PyPI `description` and `keywords` in `pyproject.toml` and refined `README.md` terminology.
+- **Scripts:**
+  - Added `scripts/shapely_modesolver.py` demonstrating a Shapely polygon `VFDModeSolver` workflow with Poynting Stokes maps.
+
+### Removed & Changed
+
+- **API Cleanup (`EMpy.devices`, `EMpy.modesolvers`, `EMpy.scattering`):**
+  - Removed legacy `TEfrac_old`, `overlap_old`, and `__overlap_old` methods from `EMpy.modesolvers.FMM`.
+  - Removed dead internal methods and privatized internal helpers across `EMpy.devices`, `EMpy.modesolvers.FD`, `EMpy.modesolvers.FMM`, and `EMpy.scattering`.
+
 ## [3.0.1] - 2026-11-23
 
 `EMpy 3.0.1` is a physics and numerical bug-fix release resolving 17 issues uncovered by a systematic electrodynamic audit across all modules, and expanding the test suite to 104 tests with closed-form analytical benchmarks covering every solver.
