@@ -7,6 +7,8 @@ permalink: /ring-resonators-photonic-circuits/
 
 ## Optical Ring Resonators & Photonic Filters in Python
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/ring_resonators_and_filters.ipynb)
+
 `EMpy.devices` models **optical ring resonators**, coupled-resonator optical waveguides (**CROW**), Mach–Zehnder interferometers (**MZI**), and dispersive **Fabry–Pérot etalons** using analytical transfer-matrix and chain-matrix formulations (`TransferMatrix`, `ChainMatrix`, `composeTMlist`, `composeCMlist`).
 
 ---
