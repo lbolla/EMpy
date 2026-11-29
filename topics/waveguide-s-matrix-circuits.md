@@ -9,6 +9,8 @@ permalink: /waveguide-s-matrix-circuits/
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/waveguide_s_matrix_circuits.ipynb)
 
+![Waveguide step junction SimpleJoint and 1x2 MMI Redheffer cascade schematic]({{ '/images/schematics/waveguide_circuits.svg' | relative_url }})
+
 `EMpy.modesolvers.geometries` and `EMpy.modesolvers.interface` compute generalized **$$2N \times 2N$$ mode-matching scattering matrices (S-matrices)** at waveguide discontinuities and cascade multi-section photonic circuits without exponential overflow.
 
 ---

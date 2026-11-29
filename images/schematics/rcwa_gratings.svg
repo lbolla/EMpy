@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-labelledby="title desc">
+  <title id="title">EMpy RCWA Grating Schematics: Dimer BIC and 3D Conical Diffraction</title>
+  <desc>Schematic of symmetric vs asymmetric dimer grating supporting dark BIC and quasi-BIC resonances, and 3D conical anisotropic RCWA diffraction orders.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <style>
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #475569; }
+      .acc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0369a1; }
+      .ray { stroke: #007edf; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .order { stroke: #64748b; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <!-- Panel 1: Dimer BIC Grating -->
+  <rect class="card" x="10" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="225" y="36" text-anchor="middle">1. Dimer Grating: Dark BIC → Quasi-BIC</text>
+  <text class="sub" x="225" y="54" text-anchor="middle">AsymmetricDoubleGrating · Q ∝ α⁻² Scaling</text>
+
+  <!-- Air superstrate -->
+  <text class="label" x="225" y="84" text-anchor="middle">Air (n = 1.0)</text>
+  <line class="ray" x1="225" y1="88" x2="225" y2="120"/>
+
+  <!-- Dimer teeth (one period Lambda) -->
+  <rect x="90" y="124" width="66" height="44" fill="#007edf" stroke="#0369a1" stroke-width="1"/>
+  <rect x="205" y="124" width="46" height="44" fill="#38bdf8" stroke="#0369a1" stroke-width="1"/>
+  <rect x="295" y="124" width="66" height="44" fill="#007edf" stroke="#0369a1" stroke-width="1"/>
+
+  <!-- Waveguide & Substrate -->
+  <rect x="65" y="168" width="320" height="26" fill="#0284c7" opacity="0.75"/>
+  <rect x="65" y="194" width="320" height="42" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+
+  <text class="label" x="123" y="150" text-anchor="middle" fill="#ffffff">dc₁</text>
+  <text class="label" x="228" y="150" text-anchor="middle" fill="#0f172a">dc₂</text>
+  <text class="sub" x="180" y="116" text-anchor="middle">dc_spacer</text>
+  <text class="acc" x="45" y="150">h_g</text>
+  <text class="label" x="225" y="185" text-anchor="middle" fill="#ffffff">Si₃N₄ Waveguide (h_wg)</text>
+  <text class="label" x="225" y="220" text-anchor="middle">SiO₂ Substrate (∞)</text>
+
+  <!-- Pitch bracket -->
+  <line x1="90" y1="102" x2="295" y2="102" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="90" y1="97" x2="90" y2="107" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="295" y1="97" x2="295" y2="107" stroke="#0f172a" stroke-width="1.2"/>
+  <text class="acc" x="192" y="98" text-anchor="middle">Pitch Λ</text>
+  <text class="sub" x="225" y="262" text-anchor="middle">IsotropicRCWA · α = (dc₁ - dc₂)/(dc₁ + dc₂)</text>
+
+  <!-- Panel 2: Conical & Anisotropic RCWA -->
+  <rect class="card" x="460" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="675" y="36" text-anchor="middle">2. 3D Conical &amp; Anisotropic RCWA</text>
+  <text class="sub" x="675" y="54" text-anchor="middle">Li Inverse-Rule Factorization &amp; ETM Recursion</text>
+
+  <!-- Grating layer -->
+  <rect x="520" y="138" width="55" height="36" fill="#007edf"/>
+  <rect x="615" y="138" width="55" height="36" fill="#007edf"/>
+  <rect x="710" y="138" width="55" height="36" fill="#007edf"/>
+  <rect x="805" y="138" width="45" height="36" fill="#007edf"/>
+  <rect x="520" y="174" width="330" height="44" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+  <text class="label" x="685" y="200" text-anchor="middle">Isotropic / Uniaxial Substrate</text>
+
+  <!-- Incident & diffraction orders -->
+  <line class="ray" x1="560" y1="74" x2="640" y2="134"/>
+  <line class="order" x1="642" y1="134" x2="725" y2="74"/>
+  <line class="order" x1="642" y1="134" x2="600" y2="74"/>
+  <line class="ray" x1="642" y1="174" x2="700" y2="238"/>
+  <line class="order" x1="642" y1="174" x2="625" y2="238"/>
+
+  <text class="acc" x="542" y="96">θ_inc, δ</text>
+  <text class="acc" x="720" y="90">DE1 (R orders)</text>
+  <text class="acc" x="710" y="236">DE3 (T orders)</text>
+  <text class="sub" x="675" y="262" text-anchor="middle">AnisotropicRCWA · Euler-Rotated Birefringent Gratings</text>
+</svg>

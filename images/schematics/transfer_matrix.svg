@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-labelledby="title desc">
+  <title id="title">EMpy Transfer Matrix Method Schematics: Multilayer DBR and Kretschmann SPR</title>
+  <desc>Schematic of quarter-wave AR/DBR multilayer stack (2x2 IsotropicTransferMatrix) and Kretschmann prism-gold-air surface plasmon resonance setup.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <style>
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #475569; }
+      .acc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0369a1; }
+      .ray { stroke: #007edf; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .norm { stroke: #94a3b8; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    </style>
+  </defs>
+
+  <!-- Panel 1: Multilayer AR & DBR -->
+  <rect class="card" x="10" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="225" y="36" text-anchor="middle">1. Isotropic &amp; 4×4 Yeh–Berreman Multilayers</text>
+  <text class="sub" x="225" y="54" text-anchor="middle">AR Coatings, DBRs &amp; Euler-Rotated Biaxial Stacks</text>
+
+  <!-- Stack layers -->
+  <rect x="75" y="112" width="300" height="20" fill="#bae6fd" stroke="#0284c7" stroke-width="1"/>
+  <rect x="75" y="132" width="300" height="20" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+  <rect x="75" y="152" width="300" height="20" fill="#bae6fd" stroke="#0284c7" stroke-width="1"/>
+  <rect x="75" y="172" width="300" height="20" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+  <rect x="75" y="192" width="300" height="46" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+
+  <text class="label" x="225" y="84" text-anchor="middle">Superstrate (Air, n₀)</text>
+  <text class="sub" x="225" y="126" text-anchor="middle">Layer 1: TiO₂ / MgF₂ (d₁ = λ₀ / 4n₁)</text>
+  <text class="sub" x="225" y="146" text-anchor="middle">Layer 2: SiO₂ (d₂ = λ₀ / 4n₂)</text>
+  <text class="sub" x="225" y="166" text-anchor="middle">⋮  (N-pair DBR / Anisotropic Stack)</text>
+  <text class="sub" x="225" y="186" text-anchor="middle">Layer M: Euler-rotated ε(φ, θ, ψ)</text>
+  <text class="label" x="225" y="220" text-anchor="middle">Substrate (BK7, ∞)</text>
+
+  <!-- Incident / Reflected / Transmitted rays -->
+  <line class="norm" x1="120" y1="68" x2="120" y2="246"/>
+  <line class="ray" x1="78" y1="74" x2="118" y2="110"/>
+  <line class="ray" x1="122" y1="110" x2="162" y2="74"/>
+  <line class="ray" x1="122" y1="192" x2="155" y2="242"/>
+  <text class="acc" x="92" y="96">θ</text>
+  <text class="acc" x="167" y="80">R</text>
+  <text class="acc" x="160" y="244">T</text>
+  <text class="sub" x="225" y="262" text-anchor="middle">IsotropicTransferMatrix / AnisotropicTransferMatrix</text>
+
+  <!-- Panel 2: Kretschmann SPR -->
+  <rect class="card" x="460" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="675" y="36" text-anchor="middle">2. Kretschmann Surface-Plasmon Resonance</text>
+  <text class="sub" x="675" y="54" text-anchor="middle">Passive Branch Cut across TIR &amp; Lossy Au (κ → 0⁺)</text>
+
+  <!-- BK7 Prism -->
+  <polygon points="545,165 675,75 805,165" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text class="label" x="675" y="132" text-anchor="middle">BK7 Prism</text>
+  <text class="sub" x="675" y="149" text-anchor="middle">n ≈ 1.515</text>
+
+  <!-- 47 nm Au Film -->
+  <rect x="545" y="165" width="260" height="14" fill="#fbbf24" stroke="#d97706" stroke-width="1.2"/>
+  <text class="label" x="815" y="176">47 nm Au</text>
+
+  <!-- Air / Surface Plasmon Wave -->
+  <rect x="545" y="179" width="260" height="58" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M 565 186 Q 585 174 605 186 T 645 186 T 685 186 T 725 186 T 765 186" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text class="sub" x="675" y="210" text-anchor="middle">Air (n = 1.0) — TM Surface Plasmon</text>
+  <text class="acc" x="675" y="226" text-anchor="middle">θ_c = 41.3° · θ_SPR ≈ 43.8°</text>
+
+  <!-- Rays -->
+  <line class="ray" x1="515" y1="115" x2="668" y2="163"/>
+  <line class="ray" x1="680" y1="163" x2="825" y2="115"/>
+  <text class="acc" x="520" y="108">TM (p-pol)</text>
+  <text class="acc" x="802" y="108">ATR Dip</text>
+  <text class="sub" x="675" y="262" text-anchor="middle">R_p(θ), T_p(θ) via Bounded ETM</text>
+</svg>

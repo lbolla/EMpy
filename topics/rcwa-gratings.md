@@ -9,6 +9,8 @@ permalink: /rcwa-gratings/
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/rcwa_gratings.ipynb)
 
+![Symmetric vs asymmetric dimer BIC grating and 3D conical RCWA schematic]({{ '/images/schematics/rcwa_gratings.svg' | relative_url }})
+
 `EMpy.RCWA` implements **Rigorous Coupled-Wave Analysis** (also known as the Fourier Modal Method) for periodic multilayer gratings in planar, conical, and 3D anisotropic regimes.
 
 ---

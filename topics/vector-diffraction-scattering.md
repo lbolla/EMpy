@@ -9,6 +9,8 @@ permalink: /vector-diffraction-scattering/
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/vector_diffraction_scattering.ipynb)
 
+![3D vector Huygens-Kottler circular aperture diffraction schematic]({{ '/images/schematics/vector_scattering.svg' | relative_url }})
+
 `EMpy.scattering` evaluates **3D vector Huygens–Kottler–Stratton–Chu diffraction integrals** (`currentsScatteringKottler`) for arbitrary equivalent electric and magnetic surface currents $$(\mathbf{J}, \mathbf{M})$$ radiating into lossless or passive lossy homogeneous dielectric media.
 
 ---

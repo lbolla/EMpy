@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-labelledby="title desc">
+  <title id="title">EMpy Waveguide Mode Solver Schematics: SOI Channel and PML Leaky Waveguide</title>
+  <desc>Schematic of SOI strip waveguide cross-section for VFDModeSolver/FMM2d and W-type depressed-cladding leaky waveguide with stretchmesh PML boundaries.</desc>
+  <defs>
+    <style>
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #475569; }
+      .acc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0369a1; }
+    </style>
+  </defs>
+
+  <!-- Panel 1: SOI Channel Cross-Section -->
+  <rect class="card" x="10" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="225" y="36" text-anchor="middle">1. 2D Waveguide Cross-Section (FD &amp; FMM)</text>
+  <text class="sub" x="225" y="54" text-anchor="middle">CrossSection / Slice Grid · TE₀ &amp; TM₀ Eigenmodes</text>
+
+  <!-- Cladding box -->
+  <rect x="85" y="76" width="280" height="154" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+  <!-- Silicon Core -->
+  <rect x="175" y="128" width="100" height="50" fill="#007edf" stroke="#0369a1" stroke-width="1.5"/>
+  <!-- Mode ellipse -->
+  <ellipse cx="225" cy="153" rx="64" ry="34" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <text class="label" x="225" y="102" text-anchor="middle">SiO₂ Cladding (n = 1.444)</text>
+  <text class="label" x="225" y="157" text-anchor="middle" fill="#ffffff">Si Core (450×220 nm)</text>
+  <text class="acc" x="225" y="210" text-anchor="middle">5-comp ε(x,y) · Stokes S₂, S₃</text>
+  <text class="sub" x="225" y="262" text-anchor="middle">SVFDModeSolver · VFDModeSolver · FMM2d</text>
+
+  <!-- Panel 2: PML Leaky Waveguide -->
+  <rect class="card" x="460" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="675" y="36" text-anchor="middle">2. Leaky Waveguide + stretchmesh PML</text>
+  <text class="sub" x="675" y="54" text-anchor="middle">Complex Coordinate Stretching (factor = 1.0 - 1.8j)</text>
+
+  <!-- Outer PML region -->
+  <rect x="530" y="76" width="290" height="154" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <!-- Outer high-index region -->
+  <rect x="562" y="98" width="226" height="110" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <!-- Low-index barrier -->
+  <rect x="602" y="118" width="146" height="70" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+  <!-- Core -->
+  <rect x="645" y="138" width="60" height="30" fill="#007edf"/>
+
+  <!-- Tunneling waves -->
+  <path d="M 708 153 Q 725 145 742 153 T 776 153 T 810 153" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <path d="M 642 153 Q 625 145 608 153 T 574 153 T 540 153" fill="none" stroke="#dc2626" stroke-width="2"/>
+
+  <text class="acc" x="675" y="92" text-anchor="middle">PML Absorbing Boundary (Im &lt; 0)</text>
+  <text class="label" x="675" y="157" text-anchor="middle" fill="#ffffff">Core</text>
+  <text class="sub" x="675" y="201" text-anchor="middle">Low-index barrier (t_b)</text>
+  <text class="sub" x="675" y="262" text-anchor="middle">stretchmesh + rix2losses → α [dB/cm]</text>
+</svg>

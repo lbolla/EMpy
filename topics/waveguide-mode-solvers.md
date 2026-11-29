@@ -9,6 +9,8 @@ permalink: /waveguide-mode-solvers/
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/waveguide_mode_solvers.ipynb)
 
+![SOI waveguide cross-section and stretchmesh PML leaky waveguide schematic]({{ '/images/schematics/waveguide_modes.svg' | relative_url }})
+
 `EMpy.modesolvers` provides both **finite-difference (`FD`)** and semi-analytical **Film Mode Matching (`FMM`)** eigenmode solvers for 1D slab and 2D channel/rib optical waveguides.
 
 ---

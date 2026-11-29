@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-labelledby="title desc">
+  <title id="title">EMpy Waveguide S-Matrix Circuit Schematics: Step Junction and MMI Cascade</title>
+  <desc>Schematic of abrupt waveguide step discontinuity (SimpleJoint passive vs reciprocal S-matrix) and 1x2 MMI Redheffer star-product cascade (GenericDevice).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <style>
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #475569; }
+      .acc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0369a1; }
+      .flow { stroke: #0f172a; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <!-- Panel 1: Step Junction -->
+  <rect class="card" x="10" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="225" y="36" text-anchor="middle">1. Waveguide Step Junction (SimpleJoint)</text>
+  <text class="sub" x="225" y="54" text-anchor="middle">2N × 2N Mode-Matching S-Matrix (VFD ↔ FMM2d)</text>
+
+  <!-- Narrow & wide waveguides -->
+  <rect x="65" y="138" width="145" height="28" fill="#007edf"/>
+  <rect x="210" y="106" width="175" height="92" fill="#0284c7"/>
+  <line x1="210" y1="84" x2="210" y2="222" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <line class="flow" x1="75" y1="126" x2="120" y2="126"/>
+  <line class="flow" x1="120" y1="178" x2="75" y2="178"/>
+  <line class="flow" x1="320" y1="126" x2="365" y2="126"/>
+
+  <text class="label" x="137" y="156" text-anchor="middle" fill="#ffffff">w_narrow</text>
+  <text class="label" x="297" y="156" text-anchor="middle" fill="#ffffff">w_wide</text>
+  <text class="acc" x="210" y="78" text-anchor="middle">SimpleJoint</text>
+  <text class="sub" x="225" y="234" text-anchor="middle">method="passive" (‖S‖₂ ≤ 1) · method="reciprocal" (S = Sᵀ)</text>
+  <text class="sub" x="225" y="262" text-anchor="middle">Generalized S-matrix &amp; T-matrix (S2T / T2S)</text>
+
+  <!-- Panel 2: 1x2 MMI Redheffer Cascade -->
+  <rect class="card" x="460" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="675" y="36" text-anchor="middle">2. 1×2 MMI &amp; Redheffer Cascade</text>
+  <text class="sub" x="675" y="54" text-anchor="middle">GenericDevice = [SWG, SimpleJoint, SWG, ...]</text>
+
+  <!-- Input WG -->
+  <rect x="495" y="140" width="65" height="24" fill="#007edf"/>
+  <!-- MMI Slab -->
+  <rect x="560" y="102" width="215" height="100" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <!-- Two output WGs -->
+  <rect x="775" y="114" width="75" height="24" fill="#007edf"/>
+  <rect x="775" y="166" width="75" height="24" fill="#007edf"/>
+
+  <!-- Self-imaging foci -->
+  <circle cx="775" cy="126" r="5" fill="#fbbf24"/>
+  <circle cx="775" cy="178" r="5" fill="#fbbf24"/>
+
+  <text class="label" x="527" y="132" text-anchor="middle">SWG_in</text>
+  <text class="label" x="667" y="148" text-anchor="middle" fill="#0f172a">MMI Region</text>
+  <text class="sub" x="667" y="166" text-anchor="middle" fill="#0f172a">L_MMI = 3/8 L_π (1×2 split)</text>
+  <text class="acc" x="812" y="108" text-anchor="middle">Port 1</text>
+  <text class="acc" x="812" y="206" text-anchor="middle">Port 2</text>
+  <text class="sub" x="675" y="262" text-anchor="middle">Overflow-free Redheffer Star-Product S-Matrix</text>
+</svg>

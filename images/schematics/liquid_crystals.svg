@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-labelledby="title desc">
+  <title id="title">EMpy Liquid Crystal Cell Schematic: 90-Degree Twisted Nematic Electro-Optics</title>
+  <desc>Schematic of 90-degree twisted nematic liquid crystal cell at V = 0 (Mauguin polarization rotation) and V > V_th (Oseen-Frank director tilt solved via solve_bvp).</desc>
+  <defs>
+    <style>
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #475569; }
+      .acc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0369a1; }
+      .rod { fill: #38bdf8; stroke: #0369a1; stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <!-- Panel 1: V = 0 Twist -->
+  <rect class="card" x="10" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="225" y="36" text-anchor="middle">1. Off-State 90° Twisted Nematic (V = 0)</text>
+  <text class="sub" x="225" y="54" text-anchor="middle">Gooch–Tarry Mauguin Waveguiding (φ = 0 → 90°)</text>
+
+  <rect x="85" y="76" width="280" height="16" fill="#cbd5e1" stroke="#64748b"/>
+  <rect x="85" y="214" width="280" height="16" fill="#cbd5e1" stroke="#64748b"/>
+  <rect x="85" y="92" width="280" height="122" fill="#f8fafc" stroke="#cbd5e1"/>
+
+  <!-- Rotating director rods across z -->
+  <ellipse class="rod" cx="225" cy="108" rx="22" ry="5"/>
+  <ellipse class="rod" cx="225" cy="131" rx="18" ry="5"/>
+  <ellipse class="rod" cx="225" cy="153" rx="13" ry="5"/>
+  <ellipse class="rod" cx="225" cy="175" rx="8" ry="5"/>
+  <circle class="rod" cx="225" cy="198" r="5"/>
+
+  <text class="label" x="380" y="112">φ = 0°</text>
+  <text class="label" x="380" y="202">φ = 90°</text>
+  <text class="acc" x="62" y="156" text-anchor="middle">d</text>
+  <text class="sub" x="225" y="262" text-anchor="middle">LiquidCrystalCell(nlayers=48) · 4×4 Berreman</text>
+
+  <!-- Panel 2: V > V_th Switching -->
+  <rect class="card" x="460" y="10" width="430" height="265" rx="8"/>
+  <text class="title" x="675" y="36" text-anchor="middle">2. Voltage Switching (V &gt; V_th)</text>
+  <text class="sub" x="675" y="54" text-anchor="middle">Coupled Oseen–Frank Elastic + Laplace BVP</text>
+
+  <rect x="535" y="76" width="280" height="16" fill="#cbd5e1" stroke="#64748b"/>
+  <rect x="535" y="214" width="280" height="16" fill="#cbd5e1" stroke="#64748b"/>
+  <rect x="535" y="92" width="280" height="122" fill="#f8fafc" stroke="#cbd5e1"/>
+
+  <!-- Tilted rods aligning with vertical E-field -->
+  <ellipse class="rod" cx="675" cy="108" rx="20" ry="5" transform="rotate(-15 675 108)"/>
+  <ellipse class="rod" cx="675" cy="131" rx="5" ry="18" transform="rotate(15 675 131)"/>
+  <ellipse class="rod" cx="675" cy="153" rx="5" ry="21"/>
+  <ellipse class="rod" cx="675" cy="175" rx="5" ry="18" transform="rotate(-15 675 175)"/>
+  <ellipse class="rod" cx="675" cy="198" rx="20" ry="5" transform="rotate(15 675 198)"/>
+
+  <text class="acc" x="505" y="132" text-anchor="middle">V(z)</text>
+  <text class="acc" x="505" y="150" text-anchor="middle">E(z)</text>
+  <text class="label" x="755" y="156">θ(z) → 90°</text>
+  <text class="sub" x="675" y="262" text-anchor="middle">scipy.integrate.solve_bvp + capacitance()</text>
+</svg>

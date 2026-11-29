@@ -9,6 +9,8 @@ permalink: /liquid-crystal-optics/
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/liquid_crystal_optics.ipynb)
 
+![90-degree twisted nematic liquid crystal cell off-state and voltage switching schematic]({{ '/images/schematics/liquid_crystals.svg' | relative_url }})
+
 `EMpy.utils.LiquidCrystalCell` solves the coupled 1D **Oseen–Frank elastic free-energy** ($$K_{11}, K_{22}, K_{33}$$, chiral wavenumber $$q_0$$) and **inhomogeneous Laplace electrostatic** boundary-value problem natively via `scipy.integrate.solve_bvp`, and expands the resulting director profile into a 4 × 4 Berreman `Multilayer` stack for `AnisotropicTransferMatrix`.
 
 ---

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-labelledby="title desc">
+  <title id="title">EMpy Optical Ring Resonator Architectures: APRR, SRR, and 3-Ring NRR CROW</title>
+  <desc>Schematic diagram of All-Pass Ring Resonator (APRR), Single-Ring Add-Drop Resonator (SRR), and 3-Ring Coupled-Resonator Optical Waveguide (NRR) simulated in EMpy.devices.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <style>
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 8; }
+      .wg { fill: none; stroke: #007edf; stroke-width: 4; stroke-linecap: round; }
+      .ring { fill: none; stroke: #007edf; stroke-width: 4; }
+      .coupler-zone { fill: #e0f2fe; stroke: #38bdf8; stroke-width: 1; stroke-dasharray: 3 2; rx: 4; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #475569; }
+      .coup { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0369a1; }
+      .flow { stroke: #0f172a; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <!-- Panel 1: APRR -->
+  <rect class="card" x="10" y="10" width="275" height="265" rx="8"/>
+  <text class="title" x="147.5" y="36" text-anchor="middle">1. APRR (All-Pass)</text>
+  <text class="sub" x="147.5" y="54" text-anchor="middle">Phase, Group Delay &amp; Dispersion</text>
+
+  <!-- Coupler highlight -->
+  <rect class="coupler-zone" x="122" y="96" width="51" height="20" rx="4"/>
+  <!-- Bus waveguide -->
+  <line class="wg" x1="42" y1="102" x2="253" y2="102"/>
+  <line class="flow" x1="34" y1="90" x2="64" y2="90"/>
+  <text class="label" x="48" y="82" text-anchor="middle">IN</text>
+  <line class="flow" x1="226" y1="90" x2="256" y2="90"/>
+  <text class="label" x="241" y="82" text-anchor="middle">THRU</text>
+
+  <!-- Ring -->
+  <circle class="ring" cx="147.5" cy="166" r="52"/>
+  <text class="coup" x="147.5" y="92" text-anchor="middle">Coupler κ₁</text>
+  <text class="label" x="147.5" y="162" text-anchor="middle">L_ring, n_eff</text>
+  <text class="sub" x="147.5" y="179" text-anchor="middle">a_rt = exp(-α L / 2)</text>
+  <text class="sub" x="147.5" y="255" text-anchor="middle">EMpy.devices.APRR</text>
+
+  <!-- Panel 2: SRR -->
+  <rect class="card" x="305" y="10" width="290" height="265" rx="8"/>
+  <text class="title" x="450" y="36" text-anchor="middle">2. SRR (Add–Drop)</text>
+  <text class="sub" x="450" y="54" text-anchor="middle">Critical Coupling: t₁ = t₂ a_rt</text>
+
+  <!-- Coupler highlights -->
+  <rect class="coupler-zone" x="424" y="86" width="52" height="19" rx="4"/>
+  <rect class="coupler-zone" x="424" y="209" width="52" height="19" rx="4"/>
+
+  <!-- Top Bus -->
+  <line class="wg" x1="337" y1="92" x2="563" y2="92"/>
+  <line class="flow" x1="332" y1="80" x2="362" y2="80"/>
+  <text class="label" x="346" y="73" text-anchor="middle">IN</text>
+  <line class="flow" x1="538" y1="80" x2="568" y2="80"/>
+  <text class="label" x="553" y="73" text-anchor="middle">THRU</text>
+
+  <!-- Ring -->
+  <circle class="ring" cx="450" cy="157" r="50"/>
+  <text class="coup" x="450" y="82" text-anchor="middle">Coupler κ₁</text>
+  <text class="coup" x="450" y="241" text-anchor="middle">Coupler κ₂</text>
+  <text class="label" x="450" y="153" text-anchor="middle">0.5 L_ring</text>
+  <text class="sub" x="450" y="169" text-anchor="middle">top &amp; bottom arcs</text>
+
+  <!-- Bottom Bus -->
+  <line class="wg" x1="337" y1="222" x2="563" y2="222"/>
+  <line class="flow" x1="362" y1="234" x2="332" y2="234"/>
+  <text class="label" x="347" y="247" text-anchor="middle">DROP</text>
+  <text class="sub" x="553" y="238" text-anchor="middle">ADD</text>
+  <text class="sub" x="450" y="262" text-anchor="middle">EMpy.devices.SRR</text>
+
+  <!-- Panel 3: 3-Ring NRR CROW -->
+  <rect class="card" x="615" y="10" width="275" height="265" rx="8"/>
+  <text class="title" x="752.5" y="36" text-anchor="middle">3. NRR (3-Ring CROW)</text>
+  <text class="sub" x="752.5" y="54" text-anchor="middle">Flat-Top Add–Drop Synthesis</text>
+
+  <!-- Top Bus -->
+  <line class="wg" x1="645" y1="86" x2="860" y2="86"/>
+  <line class="flow" x1="640" y1="75" x2="668" y2="75"/>
+  <text class="label" x="653" y="68" text-anchor="middle">IN</text>
+  <line class="flow" x1="836" y1="75" x2="864" y2="75"/>
+  <text class="label" x="850" y="68" text-anchor="middle">THRU</text>
+
+  <!-- 3 Stacked Rings -->
+  <circle class="ring" cx="752.5" cy="113" r="21"/>
+  <circle class="ring" cx="752.5" cy="161" r="21"/>
+  <circle class="ring" cx="752.5" cy="209" r="21"/>
+
+  <!-- Coupler labels -->
+  <text class="coup" x="795" y="99">κ_bus</text>
+  <text class="coup" x="795" y="140">κ_inter</text>
+  <text class="coup" x="795" y="188">κ_inter</text>
+  <text class="coup" x="795" y="229">κ_bus</text>
+
+  <!-- Bottom Bus -->
+  <line class="wg" x1="645" y1="236" x2="860" y2="236"/>
+  <line class="flow" x1="668" y1="248" x2="640" y2="248"/>
+  <text class="label" x="654" y="261" text-anchor="middle">DROP</text>
+  <text class="sub" x="752.5" y="262" text-anchor="middle">EMpy.devices.NRR</text>
+</svg>

@@ -11,6 +11,8 @@ permalink: /ring-resonators-photonic-circuits/
 
 `EMpy.devices` models **optical ring resonators**, coupled-resonator optical waveguides (**CROW**), Mach–Zehnder interferometers (**MZI**), and dispersive **Fabry–Pérot etalons** using analytical transfer-matrix and chain-matrix formulations (`TransferMatrix`, `ChainMatrix`, `composeTMlist`, `composeCMlist`).
 
+![All-pass (APRR), single-ring add-drop (SRR), and 3-ring NRR CROW optical ring resonator schematic]({{ '/images/schematics/ring_resonators.svg' | relative_url }})
+
 ---
 
 ### Supported Ring Resonator & Device Models

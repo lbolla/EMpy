@@ -9,6 +9,8 @@ permalink: /transfer-matrix-multilayers/
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lbolla/EMpy/blob/master/examples/notebooks/transfer_matrix_multilayers.ipynb)
 
+![Isotropic multilayer DBR and Kretschmann SPR schematic]({{ '/images/schematics/transfer_matrix.svg' | relative_url }})
+
 `EMpy.transfer_matrix` provides exact frequency-domain **transfer matrix method (TMM)** solvers for planar stratified media across isotropic, dispersive, lossy, plasmonic, and arbitrarily 3D-rotated anisotropic multilayers.
 
 ---
