@@ -147,6 +147,7 @@
       <nav id="site_nav" class="inner" aria-label="Main navigation">
         <div class="nav-links">
           <a href="{{ '/' | relative_url }}" {% if page.url == '/' or page.url == '/index.html' %}class="active"{% endif %}>Home</a>
+          <a href="{{ '/tutorial/' | relative_url }}" {% if page.url contains '/tutorial' %}class="active"{% endif %}>Tutorial</a>
           <a href="{{ '/methodology/' | relative_url }}" {% if page.url contains '/methodology' %}class="active"{% endif %}>Methodology &amp; References</a>
           <div class="nav-dropdown">
             <a href="{{ '/examples/' | relative_url }}" {% if page.url contains '/examples' or page.url contains '/ring-resonators' or page.url contains '/transfer-matrix' or page.url contains '/rcwa-gratings' or page.url contains '/waveguide-mode-solvers' or page.url contains '/waveguide-s-matrix' or page.url contains '/liquid-crystal' or page.url contains '/vector-diffraction' %}class="active"{% endif %} aria-haspopup="true">Examples &#9662;</a>
